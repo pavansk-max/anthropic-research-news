@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "posts": [
+  {
+   "id": "deepmind:scientific-data-curation-citation-verification-with-google-antigravity",
+   "lab": "deepmind",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "title": "Google Antigravity: Agentic Scientific Literature Workflows",
+   "desc": "Learn how Google Antigravity’s new literature skills, Dataset Curator and Citation Checker, help scientists curate datasets and verify citations",
+   "date": "2026-12-01",
+   "teams": [
+    "Science"
+   ],
+   "topics": []
+  },
   {
    "id": "server-firmware-vulnerability",
    "lab": "anthropic",
