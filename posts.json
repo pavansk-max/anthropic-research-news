@@ -2,6 +2,16 @@
  "updated": "2026-12-04",
  "posts": [
   {
+   "id": "measuring-capabilities-pacing-frontier",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "desc": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+   "date": "2026-12-04",
+   "teams": [],
+   "topics": []
+  },
+  {
    "id": "2026-midterms",
    "lab": "anthropic",
    "url": "https://www.anthropic.com/research/2026-midterms",
