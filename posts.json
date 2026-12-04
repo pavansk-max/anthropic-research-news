@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "posts": [
+  {
+   "id": "2026-midterms",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/2026-midterms",
+   "title": "Looking back on the 2026 midterms",
+   "desc": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+   "date": "2026-12-03",
+   "teams": [],
+   "topics": []
+  },
+  {
+   "id": "honeytokens",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/honeytokens",
+   "title": "Containing AI agents with honeytokens",
+   "desc": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+   "date": "2026-12-03",
+   "teams": [],
+   "topics": []
+  },
+  {
+   "id": "finding-logic-bugs",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/finding-logic-bugs",
+   "title": "Finding logic bugs without general-purpose bug oracles",
+   "desc": "Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.",
+   "date": "2026-12-02",
+   "teams": [],
+   "topics": []
+  },
+  {
+   "id": "wellbeing-ai-use",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+   "desc": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+   "date": "2026-12-02",
+   "teams": [],
+   "topics": []
+  },
+  {
+   "id": "openai:the-demand-for-frontier-intelligence",
+   "lab": "openai",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "title": "The demand for frontier intelligence",
+   "desc": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "date": "2026-12-02",
+   "teams": [
+    "Research"
+   ],
+   "topics": []
+  },
   {
    "id": "deepmind:scientific-data-curation-citation-verification-with-google-antigravity",
    "lab": "deepmind",
