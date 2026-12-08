@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-08",
  "posts": [
+  {
+   "id": "social-science-rct",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/social-science-rct",
+   "title": "Can coding agents accelerate social science?",
+   "desc": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
+   "date": "2026-12-07",
+   "teams": [],
+   "topics": []
+  },
   {
    "id": "measuring-capabilities-pacing-frontier",
    "lab": "anthropic",
