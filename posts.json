@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "posts": [
+  {
+   "id": "new-dwarf-planet-hidden-in-public-data",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+   "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+   "desc": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
+   "date": "2026-12-08",
+   "teams": [],
+   "topics": []
+  },
   {
    "id": "social-science-rct",
    "lab": "anthropic",
