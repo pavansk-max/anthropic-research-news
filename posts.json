@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "posts": [
+  {
+   "id": "multi-agent-governance",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/multi-agent-governance",
+   "title": "The political economy of multi-agent governance",
+   "desc": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+   "date": "2026-12-09",
+   "teams": [],
+   "topics": []
+  },
   {
    "id": "new-dwarf-planet-hidden-in-public-data",
    "lab": "anthropic",
