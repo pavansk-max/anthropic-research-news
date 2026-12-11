@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "posts": [
+  {
+   "id": "acceleration-in-ai-capabilities",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "title": "Understanding the acceleration in AI capabilities",
+   "desc": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+   "date": "2026-12-10",
+   "teams": [],
+   "topics": []
+  },
+  {
+   "id": "openai:reconstructing-molecular-structures-with-ai",
+   "lab": "openai",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "title": "Reconstructing molecular structures with AI",
+   "desc": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "date": "2026-12-10",
+   "teams": [
+    "Research"
+   ],
+   "topics": []
+  },
+  {
+   "id": "deepmind:alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+   "lab": "deepmind",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "desc": "AlphaFold Kinome is our new molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off to map cellular signaling.",
+   "date": "2026-12-10",
+   "teams": [
+    "Science"
+   ],
+   "topics": []
+  },
   {
    "id": "multi-agent-governance",
    "lab": "anthropic",
