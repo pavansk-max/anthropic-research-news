@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "posts": [
+  {
+   "id": "deepmind:canos-pst-and-canos-switch-easing-power-grid-congestion",
+   "lab": "deepmind",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "title": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch",
+   "desc": "CANOS-PST and CANOS-Switch are physics-constrained machine learning models that help grid operators relieve power grid congestion in milliseconds.",
+   "date": "2026-12-11",
+   "teams": [
+    "Research"
+   ],
+   "topics": []
+  },
   {
    "id": "acceleration-in-ai-capabilities",
    "lab": "anthropic",
