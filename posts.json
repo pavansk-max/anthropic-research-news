@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "posts": [
+  {
+   "id": "economic-index-data-release-december-2026",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+   "title": "Anthropic Economic Index data release: December 2026",
+   "desc": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+   "date": "2026-12-15",
+   "teams": [],
+   "topics": []
+  },
+  {
+   "id": "economic-index-december-2026-report",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "title": "Anthropic Economic Index report: Undercurrents",
+   "desc": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+   "date": "2026-12-15",
+   "teams": [],
+   "topics": []
+  },
   {
    "id": "deepmind:canos-pst-and-canos-switch-easing-power-grid-congestion",
    "lab": "deepmind",
