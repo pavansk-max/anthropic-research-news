@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "posts": [
   {
    "id": "economic-index-data-release-december-2026",
@@ -19,6 +19,18 @@
    "desc": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
    "date": "2026-12-15",
    "teams": [],
+   "topics": []
+  },
+  {
+   "id": "openai:dynamic-weird-machine-programming",
+   "lab": "openai",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "title": "Dynamic Weird Machine Programming",
+   "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "date": "2026-12-15",
+   "teams": [
+    "Research"
+   ],
    "topics": []
   },
   {
