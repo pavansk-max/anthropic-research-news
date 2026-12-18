@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "posts": [
+  {
+   "id": "progress-on-flashprove",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/progress-on-flashprove",
+   "title": "Progress on FlashProve: New features and improved efficiency",
+   "desc": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+   "date": "2026-12-17",
+   "teams": [],
+   "topics": []
+  },
   {
    "id": "economic-index-data-release-december-2026",
    "lab": "anthropic",
