@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "posts": [
+  {
+   "id": "aligning-claude",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/aligning-claude",
+   "title": "Sharing our current approach to aligning Claude",
+   "desc": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+   "date": "2026-12-21",
+   "teams": [],
+   "topics": []
+  },
+  {
+   "id": "openai:next-generation-game-development",
+   "lab": "openai",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "title": "The next generation of game development",
+   "desc": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+   "date": "2026-12-21",
+   "teams": [
+    "Publication"
+   ],
+   "topics": []
+  },
   {
    "id": "openai:human-oversight-of-ai-research",
    "lab": "openai",
