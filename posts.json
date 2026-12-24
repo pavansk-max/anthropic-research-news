@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "posts": [
   {
    "id": "openai:animating-worlds",
@@ -11,6 +11,16 @@
    "teams": [
     "Research"
    ],
+   "topics": []
+  },
+  {
+   "id": "tools-for-a-golden-library",
+   "lab": "anthropic",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "title": "Tools for building a golden library for all of mathematics",
+   "desc": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+   "date": "2026-12-23",
+   "teams": [],
    "topics": []
   },
   {
